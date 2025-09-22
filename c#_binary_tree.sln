@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "c#_binary_tree", "c#_binary_tree\c#_binary_tree.csproj", "{5AFAA594-191D-4B2C-92D8-6C433A55FF3B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5AFAA594-191D-4B2C-92D8-6C433A55FF3B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5AFAA594-191D-4B2C-92D8-6C433A55FF3B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5AFAA594-191D-4B2C-92D8-6C433A55FF3B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5AFAA594-191D-4B2C-92D8-6C433A55FF3B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2D46B06A-083B-45AF-88E8-A554FCB0B8DA}
+	EndGlobalSection
+EndGlobal
